@@ -1,0 +1,12 @@
+
+RAMA: feature/jquery
+
+IMPLEMENTACIÓN DE JQUERY
+
+En esta rama se documenta la implementación del plugin bxSlider utilizando jQuery en el proyecto web de Scott Pilgrim.
+
+Se utiliza:
+- jQuery como biblioteca JavaScript.
+- bxSlider para crear un carrusel de imágenes.
+- Inicialización del plugin mediante $(document).ready().
+- Archivo JavaScript propio para activar el plugin.
