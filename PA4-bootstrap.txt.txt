@@ -1,0 +1,12 @@
+
+RAMA: feature/bootstrap
+
+IMPLEMENTACIÓN DE BOOTSTRAP 5.3
+
+En esta rama se documenta la implementación de Bootstrap 5.3 en la página de personajes de Scott Pilgrim.
+
+Se utilizan:
+- Diseño responsivo mediante filas y columnas.
+- Tarjetas para mostrar personajes.
+- Tabla responsiva.
+- Botones con diferentes estilos de Bootstrap.
