@@ -1,0 +1,47 @@
+.personajes-bootstrap .pagina-hero { color: #fff; }
+.personajes-bootstrap .pagina-hero p:not(.etiqueta) { color: #eee; }
+.personajes-bootstrap .titulo-seccion-bs {
+    color: #ffd84d;
+    font-family: "Bangers", cursive;
+    font-size: clamp(2.1rem, 4vw, 3rem);
+    letter-spacing: .5px;
+}
+.personajes-bootstrap .texto-intro-bs { color: #ddd; }
+.personajes-bootstrap .personaje-card-bs {
+    overflow: hidden;
+    background: #29263b;
+    border: 1px solid #514365;
+    border-radius: 16px;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+    transition: transform .25s, box-shadow .25s;
+}
+.personajes-bootstrap .personaje-card-bs:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(0,0,0,.5);
+}
+.personajes-bootstrap .personaje-card-bs .card-img-top {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+}
+.personajes-bootstrap .personaje-card-bs .card-title {
+    color: #ff4fa3;
+    font-family: "Bangers", cursive;
+    font-size: 1.8rem;
+}
+.personajes-bootstrap .personaje-card-bs .card-text { color: #eee; }
+.personajes-bootstrap .btn-primary {
+    --bs-btn-bg: #8d5cff;
+    --bs-btn-border-color: #8d5cff;
+    --bs-btn-hover-bg: #7040d8;
+    --bs-btn-hover-border-color: #7040d8;
+}
+.personajes-bootstrap .btn-outline-light { --bs-btn-hover-color: #1d1b2b; }
+.personajes-bootstrap .tabla-ex-bs { margin-bottom: 0; }
+.personajes-bootstrap .tabla-ex-bs thead th { color: #ffd84d; white-space: nowrap; }
+.personajes-bootstrap .tabla-ex-bs td,
+.personajes-bootstrap .tabla-ex-bs th { padding: .85rem 1rem; }
+@media (max-width: 575.98px) {
+    .personajes-bootstrap .personaje-card-bs .card-img-top { height: 220px; }
+}
