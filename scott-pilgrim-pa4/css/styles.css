@@ -879,3 +879,14 @@ a[href^="https://"]::after {
 .bx-wrapper .bx-pager.bx-default-pager a { background: #8d5cff; }
 .bx-wrapper .bx-pager.bx-default-pager a.active { background: #ff4fa3; }
 @media (max-width: 760px) { .galeria.bxslider img { height: 250px; } }
+
+
+@media (max-width: 768px) {
+  .site-header { flex-direction: column; align-items: stretch; padding: 10px 4%; }
+  .site-header .marca { text-align: center; }
+  .site-header .menu ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; }
+  .site-header .menu a { font-size: .9rem; }
+  .hero-contenido { padding: 3rem 1.25rem; }
+  .contenido-flex { flex-direction: column; }
+  .tarjetas, .ex-grid { grid-template-columns: 1fr; }
+}
