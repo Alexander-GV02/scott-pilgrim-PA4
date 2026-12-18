@@ -1,3 +1,7 @@
+// PLUGIN JQUERY VALIDATION
+// Valida los campos del formulario de inscripción.
+// Comprueba nombre, correo electrónico y teléfono.
+// Evita enviar el formulario cuando existen errores.
 
 $(document).ready(function () {
   $('.formulario-final').validate({

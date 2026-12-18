@@ -1,3 +1,6 @@
+// PLUGIN SWEETALERT2
+// Muestra una ventana emergente de confirmación.
+// Se ejecuta cuando el formulario supera la validación.
 
 $(document).ready(function () {
 
